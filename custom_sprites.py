@@ -132,7 +132,8 @@ customSprites = {
     "elista": {"name": "Elista", "desc": "elista by WillowPunch", "author": "WillowPunch", "group": "Custom"},
     "green_mm": {"name": "Green M&M", "desc": "green_mm by FudgeFiddle", "author": "FudgeFiddle", "group": "Custom"},
     "king_of_pop": {"name": "The King of Pop", "desc": "king_of_pop by The_Uber_Camper", "author": "The_Uber_Camper", "group": "Custom"},
-    "lyn": {"name": "Lyn", "desc": "lyn by ArashiNoKishi", "author": "ArashiNoKishi", "group": "Custom"}
+    "lyn": {"name": "Lyn", "desc": "lyn by ArashiNoKishi", "author": "ArashiNoKishi", "group": "Custom"},
+    "maddie_and_baddie": {"name": "Maddie and Baddie", "desc": "maddie_and_baddie by chumpie", "author": "chumpie", "group": "Custom"}
 }
 
 customSpritesOrder = [
@@ -228,6 +229,7 @@ customSpritesOrder = [
     'buffed_eggplant',
     'cuphead',
     'madeline',
+    "maddie_and_baddie",
     'junkoid',
     'inkling_girl',
     'marga',
