@@ -127,7 +127,8 @@ customSprites = {
     "alien_3_ripley": {"name": "Ripley", "desc": "alien_3_ripley by FudgeFiddle", "author": "FudgeFiddle", "group": "Custom"},
     "am2r_style_samus": {"name": "AM2R Style Samus", "desc": "am2r_style_samus by Spencer Psilopoulos", "author": "Spencer Psilopoulos", "group": "Samus"},
     "ambureon": {"name": "Ambureon", "desc": "ambureon by Bachelorsoft", "author": "Bachelorsoft", "group": "Custom"},
-    "bart_simpson": {"name": "Bart Simpson", "desc": "bart_simpson by Raumball", "author": "Raumball", "group": "Custom"}
+    "bart_simpson": {"name": "Bart Simpson", "desc": "bart_simpson by Raumball", "author": "Raumball", "group": "Custom"},
+    "bastion": {"name": "Bastion", "desc": "bastion by Lunix", "author": "Lunix", "group": "Samus"}
 }
 
 customSpritesOrder = [
@@ -156,6 +157,7 @@ customSpritesOrder = [
     'aroace_alt',
     'agender_samus',
     'combat_armor_samus',
+    "bastion",
     'hack_ancient_chozo',
     'hack_ascent',
     'hack_decision',
