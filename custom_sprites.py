@@ -126,7 +126,8 @@ customSprites = {
     "advance_sonic": {"name": "Sonic Advance", "desc": "advance_sonic by Dawn", "author": "Dawn", "group": "Custom"},
     "alien_3_ripley": {"name": "Ripley", "desc": "alien_3_ripley by FudgeFiddle", "author": "FudgeFiddle", "group": "Custom"},
     "am2r_style_samus": {"name": "AM2R Style Samus", "desc": "am2r_style_samus by Spencer Psilopoulos", "author": "Spencer Psilopoulos", "group": "Samus"},
-    "ambureon": {"name": "Ambureon", "desc": "ambureon by Bachelorsoft", "author": "Bachelorsoft", "group": "Custom"}
+    "ambureon": {"name": "Ambureon", "desc": "ambureon by Bachelorsoft", "author": "Bachelorsoft", "group": "Custom"},
+    "bart_simpson": {"name": "Bart Simpson", "desc": "bart_simpson by Raumball", "author": "Raumball", "group": "Custom"}
 }
 
 customSpritesOrder = [
@@ -226,6 +227,7 @@ customSpritesOrder = [
     'marga',
     'earthworm_jim',
     'sans',
+    "bart_simpson",
     'ceroba_ketsukane',
     'king_graham',
     'shantae',
