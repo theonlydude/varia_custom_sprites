@@ -140,7 +140,8 @@ customSprites = {
     "pyronett_a": {"name": "Pyronett (Recolor)", "desc": "pyronett_a by DaWildWildWes, Shiru", "author": "DaWildWildWes, Shiru", "group": "Custom"},
     "spider_man": {"name": "Spider-Man", "desc": "spider_man by FudgeFiddle", "author": "FudgeFiddle", "group": "Custom"},
     "spongebob": {"name": "SpongeBob", "desc": "spongebob by FudgeFiddle", "author": "FudgeFiddle", "group": "Custom"},
-    "terrifier": {"name": "Terrifier", "desc": "terrifier by ferocious_fefe", "author": "ferocious_fefe", "group": "Custom"}
+    "terrifier": {"name": "Terrifier", "desc": "terrifier by ferocious_fefe", "author": "ferocious_fefe", "group": "Custom"},
+    "space_pirate": {"name": "Space Pirate", "desc": "space_pirate by 0x00me", "author": "0x00me", "group": "Custom"}
 }
 
 customSpritesOrder = [
@@ -279,6 +280,7 @@ customSpritesOrder = [
     'shaktool',
     'shaktool_jr',
     'alcoon',
+    "space_pirate",
     'sprite_can',
     'chairdeep',
     'tetris',
