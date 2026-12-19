@@ -121,7 +121,8 @@ customSprites = {
     '140': {"name": "140", "desc": "From the game 140", "author": "Kyzentum", "group": "Custom"},
     'SNES_Controller': {"name": "SNES Controller", "desc": "A SNES controller", "author": "Fredz00z", "group": "Custom"},
     'win95_cursor': {"name": "Win95 Cursor", "desc": "A classic Windows cursor...", "author": "PlaguedOne", "group": "Custom"},
-    'missingno': {"name": "Missing No", "desc": "Your favorite Pokemon", "author": "Little Leaden Hearts ❤", "group": "Custom"}
+    'missingno': {"name": "Missing No", "desc": "Your favorite Pokemon", "author": "Little Leaden Hearts ❤", "group": "Custom"},
+    "V1": {"name": "V1", "desc": "V1 by Tundain", "author": "Tundain", "group": "Custom"}
 }
 
 customSpritesOrder = [
@@ -191,6 +192,7 @@ customSpritesOrder = [
     'katt_aran',
     'bob',
     'fight',
+    "V1",
     'mario',
     'mario_smw',
     'mario_8bit',
