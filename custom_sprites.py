@@ -125,7 +125,8 @@ customSprites = {
     "V1": {"name": "V1", "desc": "V1 by Tundain", "author": "Tundain", "group": "Custom"},
     "advance_sonic": {"name": "Sonic Advance", "desc": "advance_sonic by Dawn", "author": "Dawn", "group": "Custom"},
     "alien_3_ripley": {"name": "Ripley", "desc": "alien_3_ripley by FudgeFiddle", "author": "FudgeFiddle", "group": "Custom"},
-    "am2r_style_samus": {"name": "AM2R Style Samus", "desc": "am2r_style_samus by Spencer Psilopoulos", "author": "Spencer Psilopoulos", "group": "Samus"}
+    "am2r_style_samus": {"name": "AM2R Style Samus", "desc": "am2r_style_samus by Spencer Psilopoulos", "author": "Spencer Psilopoulos", "group": "Samus"},
+    "ambureon": {"name": "Ambureon", "desc": "ambureon by Bachelorsoft", "author": "Bachelorsoft", "group": "Custom"}
 }
 
 customSpritesOrder = [
@@ -243,6 +244,7 @@ customSpritesOrder = [
     'cacodemon',
     'crest',
     'protogen_laso',
+    "ambureon",
     'master_hand',
     'officer_donut',
     'metroid',
