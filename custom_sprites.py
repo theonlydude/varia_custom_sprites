@@ -123,7 +123,8 @@ customSprites = {
     'win95_cursor': {"name": "Win95 Cursor", "desc": "A classic Windows cursor...", "author": "PlaguedOne", "group": "Custom"},
     'missingno': {"name": "Missing No", "desc": "Your favorite Pokemon", "author": "Little Leaden Hearts ❤", "group": "Custom"},
     "V1": {"name": "V1", "desc": "V1 by Tundain", "author": "Tundain", "group": "Custom"},
-    "advance_sonic": {"name": "Sonic Advance", "desc": "advance_sonic by Dawn", "author": "Dawn", "group": "Custom"}
+    "advance_sonic": {"name": "Sonic Advance", "desc": "advance_sonic by Dawn", "author": "Dawn", "group": "Custom"},
+    "alien_3_ripley": {"name": "Ripley", "desc": "alien_3_ripley by FudgeFiddle", "author": "FudgeFiddle", "group": "Custom"}
 }
 
 customSpritesOrder = [
@@ -194,6 +195,7 @@ customSpritesOrder = [
     'bob',
     'fight',
     "V1",
+    "alien_3_ripley",
     'mario',
     'mario_smw',
     'mario_8bit',
