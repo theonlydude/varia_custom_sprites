@@ -134,7 +134,8 @@ customSprites = {
     "king_of_pop": {"name": "The King of Pop", "desc": "king_of_pop by The_Uber_Camper", "author": "The_Uber_Camper", "group": "Custom"},
     "lyn": {"name": "Lyn", "desc": "lyn by ArashiNoKishi", "author": "ArashiNoKishi", "group": "Custom"},
     "maddie_and_baddie": {"name": "Maddie and Baddie", "desc": "maddie_and_baddie by chumpie", "author": "chumpie", "group": "Custom"},
-    "master_chief": {"name": "Master Chief", "desc": "master_chief by Schlewinow", "author": "Schlewinow", "group": "Custom"}
+    "master_chief": {"name": "Master Chief", "desc": "master_chief by Schlewinow", "author": "Schlewinow", "group": "Custom"},
+    "metroid_suit": {"name": "Metroid Suit Samus", "desc": "metroid_suit by Mattroid", "author": "Mattroid", "group": "Samus"}
 }
 
 customSpritesOrder = [
@@ -145,6 +146,7 @@ customSpritesOrder = [
     'zero_suit_samus',
     'dread',
     'dread_alt',
+    "metroid_suit",
     'samus_returns',
     "am2r_style_samus",
     'samus_metroid1',
