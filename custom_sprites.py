@@ -135,7 +135,8 @@ customSprites = {
     "lyn": {"name": "Lyn", "desc": "lyn by ArashiNoKishi", "author": "ArashiNoKishi", "group": "Custom"},
     "maddie_and_baddie": {"name": "Maddie and Baddie", "desc": "maddie_and_baddie by chumpie", "author": "chumpie", "group": "Custom"},
     "master_chief": {"name": "Master Chief", "desc": "master_chief by Schlewinow", "author": "Schlewinow", "group": "Custom"},
-    "metroid_suit": {"name": "Metroid Suit Samus", "desc": "metroid_suit by Mattroid", "author": "Mattroid", "group": "Samus"}
+    "metroid_suit": {"name": "Metroid Suit Samus", "desc": "metroid_suit by Mattroid", "author": "Mattroid", "group": "Samus"},
+    "prime_series_suit": {"name": "Prime Series Samus", "desc": "prime_series_suit by Mattroid", "author": "Mattroid", "group": "Samus"}
 }
 
 customSpritesOrder = [
@@ -151,6 +152,7 @@ customSpritesOrder = [
     "am2r_style_samus",
     'samus_metroid1',
     'nestroid',
+    "prime_series_suit",
     'dark_samus',
     'dark_samus_2',
     'dark_samus_reanimated',
