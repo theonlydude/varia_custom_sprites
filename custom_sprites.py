@@ -136,7 +136,8 @@ customSprites = {
     "maddie_and_baddie": {"name": "Maddie and Baddie", "desc": "maddie_and_baddie by chumpie", "author": "chumpie", "group": "Custom"},
     "master_chief": {"name": "Master Chief", "desc": "master_chief by Schlewinow", "author": "Schlewinow", "group": "Custom"},
     "metroid_suit": {"name": "Metroid Suit Samus", "desc": "metroid_suit by Mattroid", "author": "Mattroid", "group": "Samus"},
-    "prime_series_suit": {"name": "Prime Series Samus", "desc": "prime_series_suit by Mattroid", "author": "Mattroid", "group": "Samus"}
+    "prime_series_suit": {"name": "Prime Series Samus", "desc": "prime_series_suit by Mattroid", "author": "Mattroid", "group": "Samus"},
+    "pyronett_a": {"name": "Pyronett (Recolor)", "desc": "pyronett_a by DaWildWildWes, Shiru", "author": "DaWildWildWes, Shiru", "group": "Custom"}
 }
 
 customSpritesOrder = [
@@ -254,6 +255,7 @@ customSpritesOrder = [
     'arcana',
     'maria_pollo',
     'pyronett',
+    "pyronett_a",
     'bruno',
     'kiara',
     'kiara_idol',
