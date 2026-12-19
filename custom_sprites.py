@@ -133,7 +133,8 @@ customSprites = {
     "green_mm": {"name": "Green M&M", "desc": "green_mm by FudgeFiddle", "author": "FudgeFiddle", "group": "Custom"},
     "king_of_pop": {"name": "The King of Pop", "desc": "king_of_pop by The_Uber_Camper", "author": "The_Uber_Camper", "group": "Custom"},
     "lyn": {"name": "Lyn", "desc": "lyn by ArashiNoKishi", "author": "ArashiNoKishi", "group": "Custom"},
-    "maddie_and_baddie": {"name": "Maddie and Baddie", "desc": "maddie_and_baddie by chumpie", "author": "chumpie", "group": "Custom"}
+    "maddie_and_baddie": {"name": "Maddie and Baddie", "desc": "maddie_and_baddie by chumpie", "author": "chumpie", "group": "Custom"},
+    "master_chief": {"name": "Master Chief", "desc": "master_chief by Schlewinow", "author": "Schlewinow", "group": "Custom"}
 }
 
 customSpritesOrder = [
@@ -202,6 +203,7 @@ customSpritesOrder = [
     'super_controid',
     'brad_fang',
     'plissken',
+    "master_chief",
     'katt_aran',
     'bob',
     'fight',
