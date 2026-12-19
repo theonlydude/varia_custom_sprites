@@ -122,7 +122,8 @@ customSprites = {
     'SNES_Controller': {"name": "SNES Controller", "desc": "A SNES controller", "author": "Fredz00z", "group": "Custom"},
     'win95_cursor': {"name": "Win95 Cursor", "desc": "A classic Windows cursor...", "author": "PlaguedOne", "group": "Custom"},
     'missingno': {"name": "Missing No", "desc": "Your favorite Pokemon", "author": "Little Leaden Hearts ❤", "group": "Custom"},
-    "V1": {"name": "V1", "desc": "V1 by Tundain", "author": "Tundain", "group": "Custom"}
+    "V1": {"name": "V1", "desc": "V1 by Tundain", "author": "Tundain", "group": "Custom"},
+    "advance_sonic": {"name": "Sonic Advance", "desc": "advance_sonic by Dawn", "author": "Dawn", "group": "Custom"}
 }
 
 customSpritesOrder = [
@@ -203,6 +204,7 @@ customSpritesOrder = [
     'diddy_kong',
     'charizard',
     'sonic',
+    "advance_sonic",
     'tails',
     'knuckles',
     'goku',
