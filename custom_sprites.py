@@ -137,7 +137,8 @@ customSprites = {
     "master_chief": {"name": "Master Chief", "desc": "master_chief by Schlewinow", "author": "Schlewinow", "group": "Custom"},
     "metroid_suit": {"name": "Metroid Suit Samus", "desc": "metroid_suit by Mattroid", "author": "Mattroid", "group": "Samus"},
     "prime_series_suit": {"name": "Prime Series Samus", "desc": "prime_series_suit by Mattroid", "author": "Mattroid", "group": "Samus"},
-    "pyronett_a": {"name": "Pyronett (Recolor)", "desc": "pyronett_a by DaWildWildWes, Shiru", "author": "DaWildWildWes, Shiru", "group": "Custom"}
+    "pyronett_a": {"name": "Pyronett (Recolor)", "desc": "pyronett_a by DaWildWildWes, Shiru", "author": "DaWildWildWes, Shiru", "group": "Custom"},
+    "spider_man": {"name": "Spider-Man", "desc": "spider_man by FudgeFiddle", "author": "FudgeFiddle", "group": "Custom"}
 }
 
 customSpritesOrder = [
@@ -251,6 +252,7 @@ customSpritesOrder = [
     'ronald_mcdonald',
     'captain_novolin',
     "green_mm",
+    "spider_man",
     'moonclif',
     'arcana',
     'maria_pollo',
