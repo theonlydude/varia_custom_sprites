@@ -138,7 +138,8 @@ customSprites = {
     "metroid_suit": {"name": "Metroid Suit Samus", "desc": "metroid_suit by Mattroid", "author": "Mattroid", "group": "Samus"},
     "prime_series_suit": {"name": "Prime Series Samus", "desc": "prime_series_suit by Mattroid", "author": "Mattroid", "group": "Samus"},
     "pyronett_a": {"name": "Pyronett (Recolor)", "desc": "pyronett_a by DaWildWildWes, Shiru", "author": "DaWildWildWes, Shiru", "group": "Custom"},
-    "spider_man": {"name": "Spider-Man", "desc": "spider_man by FudgeFiddle", "author": "FudgeFiddle", "group": "Custom"}
+    "spider_man": {"name": "Spider-Man", "desc": "spider_man by FudgeFiddle", "author": "FudgeFiddle", "group": "Custom"},
+    "spongebob": {"name": "SpongeBob", "desc": "spongebob by FudgeFiddle", "author": "FudgeFiddle", "group": "Custom"}
 }
 
 customSpritesOrder = [
@@ -229,6 +230,7 @@ customSpritesOrder = [
     'tails',
     'knuckles',
     'goku',
+    "spongebob",
     'crewmate',
     'buffed_kirby',
     'kirby',
