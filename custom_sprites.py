@@ -129,7 +129,8 @@ customSprites = {
     "ambureon": {"name": "Ambureon", "desc": "ambureon by Bachelorsoft", "author": "Bachelorsoft", "group": "Custom"},
     "bart_simpson": {"name": "Bart Simpson", "desc": "bart_simpson by Raumball", "author": "Raumball", "group": "Custom"},
     "bastion": {"name": "Bastion", "desc": "bastion by Lunix", "author": "Lunix", "group": "Samus"},
-    "elista": {"name": "Elista", "desc": "elista by WillowPunch", "author": "WillowPunch", "group": "Custom"}
+    "elista": {"name": "Elista", "desc": "elista by WillowPunch", "author": "WillowPunch", "group": "Custom"},
+    "green_mm": {"name": "Green M&M", "desc": "green_mm by FudgeFiddle", "author": "FudgeFiddle", "group": "Custom"}
 }
 
 customSpritesOrder = [
@@ -236,6 +237,7 @@ customSpritesOrder = [
     'shantae',
     'ronald_mcdonald',
     'captain_novolin',
+    "green_mm",
     'moonclif',
     'arcana',
     'maria_pollo',
