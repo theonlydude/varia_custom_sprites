@@ -131,7 +131,8 @@ customSprites = {
     "bastion": {"name": "Bastion", "desc": "bastion by Lunix", "author": "Lunix", "group": "Samus"},
     "elista": {"name": "Elista", "desc": "elista by WillowPunch", "author": "WillowPunch", "group": "Custom"},
     "green_mm": {"name": "Green M&M", "desc": "green_mm by FudgeFiddle", "author": "FudgeFiddle", "group": "Custom"},
-    "king_of_pop": {"name": "The King of Pop", "desc": "king_of_pop by The_Uber_Camper", "author": "The_Uber_Camper", "group": "Custom"}
+    "king_of_pop": {"name": "The King of Pop", "desc": "king_of_pop by The_Uber_Camper", "author": "The_Uber_Camper", "group": "Custom"},
+    "lyn": {"name": "Lyn", "desc": "lyn by ArashiNoKishi", "author": "ArashiNoKishi", "group": "Custom"}
 }
 
 customSpritesOrder = [
@@ -236,6 +237,7 @@ customSpritesOrder = [
     'ceroba_ketsukane',
     'king_graham',
     'shantae',
+    "lyn",
     "king_of_pop",
     'ronald_mcdonald',
     'captain_novolin',
